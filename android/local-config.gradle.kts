@@ -3,5 +3,5 @@ extra.apply {
     set("minSdk", 24)
     set("targetSdk", 37)
     set("javaVersion", JavaVersion.VERSION_21)
-    set("androidGradlePluginVersion", "9.2.1")
+    set("androidGradlePluginVersion", "9.3.2")
 }

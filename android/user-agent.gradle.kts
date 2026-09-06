@@ -2,15 +2,12 @@ import com.android.build.api.dsl.LibraryExtension
 
 val libraryName = "flutter-fire-analytics"
 
-val libraryVersionName = project.projectDir.parentFile
+val libraryVersionName = projectDir.parentFile
     .resolve("pubspec.yaml")
     .takeIf { it.exists() }
     ?.readText()
     ?.let { yaml ->
-        Regex(
-            "^version:\\s*['\"]?([^\\n'\"]*)['\"]?$",
-            RegexOption.MULTILINE
-        )
+        Regex("^version:\\s*['\"]?([^\\n'\"]*)['\"]?$", RegexOption.MULTILINE)
             .find(yaml)
             ?.groupValues
             ?.get(1)

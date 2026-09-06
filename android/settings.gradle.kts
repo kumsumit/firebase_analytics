@@ -1,8 +1,8 @@
 pluginManagement {
-    val androidGradlePluginVersion =
-        providers.gradleProperty("androidGradlePluginVersion")
-            .orElse("9.2.1")
-            .get()
+    val androidGradlePluginVersion = providers
+        .gradleProperty("androidGradlePluginVersion")
+        .orElse("9.3.2")
+        .get()
 
     repositories {
         google()
